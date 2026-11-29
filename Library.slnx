@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BooksApi/BooksApi.csproj" />
+  <Project Path="BooksClient/BooksClient.csproj" />
+</Solution>

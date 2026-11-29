@@ -1,0 +1,35 @@
+@BooksApi_HostAddress = http://localhost:5141
+
+### Get all books
+GET {{BooksApi_HostAddress}}/api/books
+
+### Get book by id
+GET {{BooksApi_HostAddress}}/api/books/1
+
+### Search by title or author
+GET {{BooksApi_HostAddress}}/api/books/search?text=Tolstoy
+
+### Add a book
+POST {{BooksApi_HostAddress}}/api/books
+Content-Type: application/json
+
+{
+  "title": "Anna Karenina",
+  "author": "Leo Tolstoy",
+  "year": 1878,
+  "isbn": "978-5-389-04947-5"
+}
+
+### Update a book
+PUT {{BooksApi_HostAddress}}/api/books/1
+Content-Type: application/json
+
+{
+  "title": "The Master and Margarita (2nd ed.)",
+  "author": "Mikhail Bulgakov",
+  "year": 1967,
+  "isbn": "978-5-17-090624-3"
+}
+
+### Delete a book
+DELETE {{BooksApi_HostAddress}}/api/books/4

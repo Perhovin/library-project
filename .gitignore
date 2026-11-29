@@ -1,0 +1,21 @@
+﻿# Build output
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local SQLite database (recreated on startup)
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets / local overrides
+.env
+appsettings.*.local.json
+
+# Personal notes
+PROGRESS.md
